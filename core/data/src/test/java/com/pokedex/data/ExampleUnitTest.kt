@@ -1,4 +1,4 @@
-package com.example.data
+package com.pokedex.data
 
 import org.junit.Test
 

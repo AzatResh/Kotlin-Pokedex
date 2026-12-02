@@ -1,4 +1,4 @@
-package com.example.data.dto
+package com.pokedex.data.dto
 
 data class PokemonDTO (
     val name: String,

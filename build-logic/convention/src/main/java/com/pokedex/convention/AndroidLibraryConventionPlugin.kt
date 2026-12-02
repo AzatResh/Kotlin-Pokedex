@@ -14,20 +14,20 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
         extensions.configure<LibraryExtension> {
             compileSdk {
                 version = release(
-                    libs.findVersion("android-compile-sdk")
+                    libs.findVersion("androidCompileSdk")
                         .get()
                         .toString()
                         .toInt()
                 ) {
-                    minorApiLevel = libs.findVersion("android-compile-sdk-minor")
-                        .get()
-                        .toString()
-                        .toInt()
+//                    minorApiLevel = libs.findVersion("android-compile-sdk-minor")
+//                        .get()
+//                        .toString()
+//                        .toInt()
                 }
             }
 
             defaultConfig {
-                minSdk = libs.findVersion("android-min-sdk")
+                minSdk = libs.findVersion("androidMinSdk")
                     .get()
                     .toString()
                     .toInt()

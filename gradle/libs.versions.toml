@@ -17,19 +17,27 @@ retrofit = "3.0.0"
 appcompat = "1.6.1"
 material = "1.10.0"
 
+ksp = "2.3.9"
+hilt = "2.60.1"
+
 # android sdk
-android-compile-sdk = "37"
-android-compile-sdk-minor = "1"
-android-min-sdk = "24"
+androidCompileSdk = "37"
+androidCompileSdkMinor = "1"
+androidMinSdk = "24"
+androidTargetSdk = "37"
 
 [libraries]
 # build settings
 gradle-plugin-android = {module = "com.android.tools.build:gradle", version.ref = "agp"}
-# domain
+
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "converterGson" }
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 javax-inject = { module = "javax.inject:javax.inject", version.ref = "javaxInject" }
+
+# di
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
 
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
@@ -56,6 +64,9 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "jetbrainsKotlinJvm" }
 android-library = { id = "com.android.library", version.ref = "agp" }
+
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
 
 # project plugins
 pokedex-android-library = { id = "com.pokedex.android.library", version = "unspecified" }

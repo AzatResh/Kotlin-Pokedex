@@ -1,4 +1,4 @@
-package com.example.data.di
+package com.pokedex.data.module
 
 import com.google.gson.Gson
 import com.google.gson.GsonBuilder
@@ -6,6 +6,10 @@ import com.pokedex.data.api.PokemonApiService
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 import javax.inject.Singleton
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
 
 @Module
 @InstallIn(SingletonComponent::class)

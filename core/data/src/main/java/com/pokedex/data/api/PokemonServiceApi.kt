@@ -1,4 +1,4 @@
-package com.example.data.api
+package com.pokedex.data.api
 
 import com.pokedex.data.dto.PaginatedResponseDTO;
 import com.pokedex.data.dto.PokemonDTO;
