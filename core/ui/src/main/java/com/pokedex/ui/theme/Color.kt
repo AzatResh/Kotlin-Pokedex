@@ -1,4 +1,4 @@
-package com.pokedex.app.ui.theme
+package com.pokedex.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

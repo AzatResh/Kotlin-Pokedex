@@ -1,4 +1,4 @@
-package com.example.app
+package com.pokedex.app
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp
